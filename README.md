@@ -1,5 +1,7 @@
 # CLI Proxy API
 
+> **Use upstream for Claude 5.6.** The [official CLIProxyAPI v8.1.36 release](https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.36) supports Claude Opus 5.6 and Sonnet 5.6. Use `eceasy/cli-proxy-api:v8.1.36` instead of building this fork for those models.
+
 English | [中文](README_CN.md) | [日本語](README_JA.md)
 
 If you want to use CLIProxyAPI on your desktop, we recommend our [EasyCLIProxyAPI](https://github.com/router-for-me/EasyCLIProxyAPI) desktop client. It provides a graphical configuration UI, automatic updates, system tray integration, and one-click start/stop for the CLIProxyAPI service.
@@ -126,7 +128,7 @@ PackyCode provides special discounts for our software users: register using <a h
 
 CLIProxyAPI Guides: [https://help.router-for.me/](https://help.router-for.me/)
 
-### Claude Opus 5.5 with Claude OAuth
+### Historical setup: Claude Opus 5.5 with Claude OAuth
 
 This fork supports `claude-opus-5-5` through a Claude subscription and exposes it through the normal OpenAI- and Anthropic-compatible endpoints. The setup below keeps both the proxy and its OAuth callback bound to localhost.
 
